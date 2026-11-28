@@ -7,6 +7,8 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/stack.svg"><img src="assets/dark/stack.svg" width="100%" alt="Flutter, Dart, Kotlin, Next.js, TypeScript, React, GSAP, Node.js, Socket.IO, Odoo, PostgreSQL, Firebase, Supabase, Vercel, Figma"></picture></p>
 
+<p align="center"><a href="https://ahmedhamed.me/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/work-head.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/work-head.svg"><img src="assets/dark/work-head.svg" width="100%" alt="Selected work — already in people&#x27;s hands."></picture></a></p>
+
 <p align="center">
   <a href="https://ahmedhamed.me/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-groo-hr.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/card-groo-hr.svg"><img src="assets/dark/card-groo-hr.svg" width="49%" alt="Groo HR — A simpler workday, in one app."></picture></a>
   <a href="https://ahmedhamed.me/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-livora.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/card-livora.svg"><img src="assets/dark/card-livora.svg" width="49%" alt="Livora — Property ownership, made easier."></picture></a>
@@ -17,7 +19,7 @@
 </p>
 <p align="center"><a href="https://ahmedhamed.me/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-pait.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/card-pait.svg"><img src="assets/dark/card-pait.svg" width="100%" alt="PAIT — A software company&#x27;s front door, in two languages."></picture></a></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nda.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/nda.svg"><img src="assets/dark/nda.svg" width="100%" alt="Client code is private / under NDA — these widgets open the case studies at ahmedhamed.me."></picture></p>
+<p align="center"><a href="https://ahmedhamed.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nda.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/nda.svg"><img src="assets/dark/nda.svg" width="100%" alt="Client code is private / under NDA — every widget opens the full case study at ahmedhamed.me."></picture></a></p>
 
 <p align="center"><a href="https://ahmedhamed.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cta.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/cta.svg"><img src="assets/dark/cta.svg" width="100%" alt="Your next idea. Let&#x27;s build it."></picture></a></p>
 
