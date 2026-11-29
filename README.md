@@ -5,7 +5,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/stats.svg"><img src="assets/dark/stats.svg" width="100%" alt="5+ years shipping · 30+ projects · 3 platforms"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/stack.svg"><img src="assets/dark/stack.svg" width="100%" alt="Flutter, Dart, Kotlin, Next.js, TypeScript, React, GSAP, Node.js, Socket.IO, Odoo, PostgreSQL, Firebase, Supabase, Vercel, Figma"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/stack.svg"><img src="assets/dark/stack.svg" width="100%" alt="Figma, Flutter, Dart, Kotlin, Next.js, TypeScript, React, GSAP, Node.js, Express, REST, GraphQL, Socket.IO, Odoo, PostgreSQL, SQLite, Firebase, Supabase, Docker, AWS, GitHub Actions, Vercel"></picture></p>
 
 <p align="center"><a href="https://ahmedhamed.me/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/work-head.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/work-head.svg"><img src="assets/dark/work-head.svg" width="100%" alt="Selected work — already in people&#x27;s hands."></picture></a></p>
 
